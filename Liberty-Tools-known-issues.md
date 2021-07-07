@@ -1,3 +1,4 @@
+#### 21.0.0.3
 | Symptom | Workaround |
 | ------- | ---------- |
 | When creating or importing a project which uses the [Liberty Gradle plugin](https://github.com/OpenLiberty/ci.gradle) version 3.x, no prompt appears to create a runtime and server for the project. | This can be worked around by manually specifying the location of the server.xml in the build.gradle file which is detailed in [this issue.](https://github.com/OpenLiberty/open-liberty-tools/issues/419) | 
