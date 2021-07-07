@@ -1,7 +1,7 @@
 #### 21.0.0.6
 | Symptom | Workaround |
 | ------- | ---------- |
-| When using WDT to create a container using Docker 3.3.2 or above, Docker exposes the ports in a way WDT does not currently support. Creating and interacting with a server may produce errors due to this. We are working on fixing this. | To workaround this issue, please either use docker run to start your container rather than WDT, or downgrade to a version of Docker prior to 3.3.2. |
+| When using WDT to create a container using Docker 3.3.2 or above, Docker exposes the ports in a way WDT does not currently support. Creating and interacting with a server may produce errors due to this. We are working on fixing this. | To workaround this issue, please either use `docker run` to start your container rather than WDT, or downgrade to a version of Docker prior to 3.3.2. |
 
 #### 21.0.0.3
 | Symptom | Workaround |
