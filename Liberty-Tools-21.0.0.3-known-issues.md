@@ -1,0 +1,1 @@
+This page has moved to [https://github.com/OpenLiberty/open-liberty-tools/wiki/Liberty-Tools-known-issues](https://github.com/OpenLiberty/open-liberty-tools/wiki/Liberty-Tools-known-issues)
