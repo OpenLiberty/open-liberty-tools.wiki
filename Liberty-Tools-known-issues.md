@@ -1,8 +1,8 @@
 #### 21.0.0.9
 | Symptom | Workaround |
 | ------- | ---------- |
-| When using WDT to start a Liberty container using Java 11+ in debug mode, the process will hang indefinitely and the debugger will not correctly attach itself to the runtime. | To workaround this issue, add `-e WLP_DEBUG_REMOTE=y` to the `docker run` command. |
-| When using the Docker Tooling perspective to pull an image, you may encounter the following error: `org.mandas.docker.client.exceptions.DockerException: java.io.IOException: Cannot run program "docker-credential-desktop": error=2, No such file or directory`. | To workaround this issue, use `docker pull` manually to pull down the image you need rather than using the tooling. |
+| When using WDT to start a Liberty container using Java 11+ in debug mode, the process will hang indefinitely and the debugger will not correctly attach itself to the runtime. | To workaround this issue, add `-e WLP_DEBUG_REMOTE=y` to the `docker run` command. Issue raised [here](https://github.com/OpenLiberty/open-liberty-tools/issues/436). |
+| When using the Docker Tooling perspective to pull an image, you may encounter the following error: `org.mandas.docker.client.exceptions.DockerException: java.io.IOException: Cannot run program "docker-credential-desktop": error=2, No such file or directory`. | To workaround this issue, use `docker pull` manually to pull down the image you need rather than using the tooling. Issue raised [here](https://github.com/OpenLiberty/open-liberty-tools/issues/437).|
 
 #### 21.0.0.3
 | Symptom | Workaround |
