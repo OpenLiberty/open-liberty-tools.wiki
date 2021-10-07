@@ -1,7 +1,8 @@
-#### 21.0.0.6
+#### 21.0.0.9
 | Symptom | Workaround |
 | ------- | ---------- |
-| When using WDT to create a container using Docker 3.3.2 or above, Docker exposes the ports in a way WDT does not currently support. Creating and interacting with a server in the Servers view may produce errors due to this - e.g. `The connection failed. If the server is started and the security credentials are correct, check the server logs for other problems`. We are working on fixing this. | To workaround this issue, please either use `docker run` to start your container rather than WDT, or downgrade to a version of Docker prior to 3.3.2. |
+| When using WDT to start a Liberty container using Java 11+ in debug mode, the process will hang indefinitely and the debugger will not correctly attach itself to the runtime. | To workaround this issue, add `-e WLP_DEBUG_REMOTE=y` to the `docker run` command. |
+| When using the Docker Tooling perspective to pull an image, you may encounter the following error: `org.mandas.docker.client.exceptions.DockerException: java.io.IOException: Cannot run program "docker-credential-desktop": error=2, No such file or directory`. | To workaround this issue, use `docker pull` manually to pull down the image you need rather than using the tooling. |
 
 #### 21.0.0.3
 | Symptom | Workaround |
