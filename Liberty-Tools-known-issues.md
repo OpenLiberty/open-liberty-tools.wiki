@@ -13,3 +13,8 @@
 | Installing the Liberty Developer Tools on 2020-09 eclipse using openjdk jdk-11.0.10+9 we have seen a "Do you trust these certificates?" screen pop up for "IBM Canada Limited; Digital ID class 3 - Java Object Signing; IBM Canada Limited" | Either use Eclipse 2020-12 or later, or run 2020-09 with the VM bundled with 2020-12 (or later) in, for example, plugins/org.eclipse.justj.openjdk.hotspot.<br>jre.full.win32.x86_64_15.0.1.v20201027-0507 (this will vary depending on your platform). This should be specified on the -vm parameter in the eclipse.ini.  If you are unable to do this you can accept the certificate. |
 
 - Aesthetic inconsistencies present in some wizards when using dark mode
+
+#### 20.0.0.6
+| Symptom | Workaround |
+| ------- | ---------- |
+| IBM Websphere Development Tools for WAS 9.0.5 fails installing on STS version 4.7.2.  In "Help>Install New Software>Manage>Available Software sites" STS only lists "Latest Eclipse Release" and prerequisites software for the WDT install is available in the eclipse release STS is based on not the latest release | In "Help>Install New Software>Manage>Available Software" add an entry Name=20-06,Location=http://download.eclipse.org/releases/2020-06" |
