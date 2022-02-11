@@ -17,4 +17,5 @@
 #### 20.0.0.6
 | Symptom | Workaround |
 | ------- | ---------- |
-| IBM Websphere Development Tools for WAS 9.0.5 fails installing on STS version 4.7.2.  In `Help>Install New Software>Manage>Available Software sites` STS only lists `Latest Eclipse Release` and prerequisite software for the WDT install which is available in the eclipse release STS is based on not the latest release | In `Help>Install New Software>Manage>Available Software` add an entry `Name=20-06,Location=http://download.eclipse.org/releases/2020-06` |
+| IBM WebSphere Developer Tools for WAS 9.0.5 fails installing on STS version 4.7.2.  In `Help>Install New Software>Manage>Available Software sites` STS only lists `Latest Eclipse Release` and the correct levels of the prerequisite software for the WDT install are available in the eclipse downloads for the release of eclipse which STS 4.7.2 is based on not in latest.| In `Help>Install New Software>Manage>Available Software` add an entry `Name=20-06,Location=http://download.eclipse.org/releases/2020-06` and un-tick `Latest Eclipse Release` |
+
