@@ -3,6 +3,8 @@
 | ------- | ---------- |
 | When using the Docker Tooling perspective to pull an image, you may encounter the following error: `org.mandas.docker.client.exceptions.DockerException: java.io.IOException: Cannot run program "docker-credential-desktop": error=2, No such file or directory`. | To workaround this issue, go to ~/.docker/config.json and change `credsStore` to `credStore`. You may also use `docker pull` manually to pull down the image you need rather than using the tooling. Issue raised [here](https://github.com/OpenLiberty/open-liberty-tools/issues/437).|
 
+Out of service release
+
 #### 21.0.0.3
 | Symptom | Workaround |
 | ------- | ---------- |
